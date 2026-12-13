@@ -8,11 +8,7 @@ This repository contains the projects I developed as part of my **CodSoft Python
 
 ## Projects Completed
 
- Task no /   Project 
- 
- Task 1 /   To-Do List 
- Task 2 /   Calculator 
- Task 3 /   Password Generator 
+To-Do List / Calculator / Password Generator 
  
 
 ## Technologies Used
