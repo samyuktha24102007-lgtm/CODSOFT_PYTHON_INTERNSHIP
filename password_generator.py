@@ -2,7 +2,7 @@
 import random
 import string
 
-print("===== PASSWORD GENERATOR =====")
+print(" PASSWORD GENERATOR ")
 
 length = int(input("Enter password length: "))
 
